@@ -1,0 +1,3 @@
+Shyriai 1.1.0.
+• Stable version: the game is the same as 1.0.1.
+Requires Android 7 or newer and OpenGL ES 3.0.
